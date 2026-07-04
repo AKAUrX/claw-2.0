@@ -1,0 +1,58 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime state
+.claw/
+tools/
+claw_settings.json
+debug_search.png
+debug_*.png
+debug_*.txt
+
+# Secrets and user credentials
+kimi_api_key.txt
+kimi_api_base.txt
+*.key
+*.pem
+*.env
+.env
+.env.*
+TikTokDownloader/cookie.txt
+TikTokDownloader/test_cookie.ini
+
+# User data and generated outputs
+01_采集/
+02_语音/
+03_输出/
+04_重构/
+release/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.xlsx
+*.xls
+*.csv
+
+# Internal development notes
+claw_memory.md
+CLAW_DEV_GUIDE.md
+AI_REVIEW.md
+BUSINESS.md
+开发需求.md
+PROMPTS.md
+README.txt
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
